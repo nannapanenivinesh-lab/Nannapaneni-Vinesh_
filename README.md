@@ -45,7 +45,7 @@ Visual Studio Code  Power BI
 - Developing full-stack web applications.
 - Building meaningful real-world projects.
 - Exploring new technologies and development practices.
-- 
+  
 ## Connect With Me
 - GitHub: https://github.com/nannapanenivinesh-lab;
 - LinkedIn: https://www.linkedin.com/in/nannapaneni-vinesh-79ab25365/
