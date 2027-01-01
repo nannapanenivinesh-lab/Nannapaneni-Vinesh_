@@ -13,17 +13,18 @@ I'm continuously learning, exploring new technologies, and improving my problem-
  Focused on building practical projects and improving my technical skills.
  Working towards becoming a skilled software developer.
 
-Tech Stack & Tools
-Programming Languages
+Tech Stack & Tools:-
+
+Programming Languages:
 Python  Java 
 JavaScript
-Web Development
+Web Development:
 HTML5  CSS3 
 React.js Node.js 
 Express.js MongoDB
 MySQL Tailwind CSS
 
-Tools & Platforms
+Tools & Platforms:
 Git  GitHub 
 Visual Studio Code  Power BI
 
