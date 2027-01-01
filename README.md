@@ -14,31 +14,27 @@ I'm continuously learning, exploring new technologies, and improving my problem-
  Working towards becoming a skilled software developer.
 
 Tech Stack & Tools
-
 Programming Languages
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" /> \</p>
-
+Python  Java 
+JavaScript
 Web Development
-
-\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,tailwind](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,tailwind)" /> \</p>
+HTML5  CSS3 
+React.js Node.js 
+Express.js MongoDB
+MySQL Tailwind CSS
 
 Tools & Platforms
+Git  GitHub 
+Visual Studio Code  Power BI
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
-\</p>
+Computer Science Fundamentals
 
-Other Technologies
+- Data Structures and Algorithms (DSA)
+- Database Management Systems (DBMS)
+- Operating Systems (OS)
+- Computer Networks (CN)
+- Object-Oriented Programming (OOP)
 
-- Power BI
-- Data Structures and Algorithms
-- DBMS
-- Operating Systems
-- Computer Networks
-- Object-Oriented Programming
-
----
  Featured Projects
 
 *Projects will be added here as I build and publish them.*
