@@ -13,35 +13,30 @@ I'm continuously learning, exploring new technologies, and improving my problem-
  Focused on building practical projects and improving my technical skills.
  Working towards becoming a skilled software developer.
 
- Technical Skills
+Tech Stack & Tools
 
- Programming Languages
-- Python
-- Java
-- JavaScript
+Programming Languages
+
+\<p>   \<img src="[https://skillicons.dev/icons?i=python,java,js](https://skillicons.dev/icons?i=python,java,js)" /> \</p>
 
 Web Development
-- HTML
-- CSS
-- React.js
-- Node.js
-- Express.js
-- MongoDB
-- MySQL
-- Tailwind CSS
 
-Computer Science Fundamentals
+\<p>   \<img src="[https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,tailwind](https://skillicons.dev/icons?i=html,css,react,nodejs,express,mongodb,mysql,tailwind)" /> \</p>
+
+Tools & Platforms
+
+\<p>
+&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode](https://skillicons.dev/icons?i=git,github,vscode)" />
+\</p>
+
+Other Technologies
+
+- Power BI
 - Data Structures and Algorithms
-- Database Management Systems
+- DBMS
 - Operating Systems
 - Computer Networks
 - Object-Oriented Programming
-
-Tools
-- Git
-- GitHub
-- Visual Studio Code
-- Power BI
 
 ---
  Featured Projects
