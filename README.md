@@ -1,5 +1,5 @@
 ## Hi there, I'm Vinesh! 👋
-## B.Tech Computer Science Engineering Student  Aspiring Software Developer
+## B.Tech Computer Science Engineering Student | Aspiring Software Developer
 
 Welcome to my GitHub profile!
 
